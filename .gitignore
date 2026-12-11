@@ -25,3 +25,7 @@ Desktop.ini
 .local-backups/
 .readme-backups/
 # END local Codex files
+
+# Generated release workflow output
+/release-artifacts/
+/release-build/
