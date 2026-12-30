@@ -62,7 +62,7 @@ Renaming does not remove file metadata or redact file contents. Original names a
 
 ## Reuse
 
-This software is provided “as is”, without warranty of any kind. You may use, modify, and distribute it, provided you credit SavageBulldogOG and include a link to this repository.
+This software is provided “as is”, without warranty of any kind. You may use, modify, and distribute it, provided you credit SavageBulldog and include a link to this repository.
 
 [redact_filenames_on_rightclick](https://github.com/SBDG-0/redact_filenames_on_rightclick)
 
